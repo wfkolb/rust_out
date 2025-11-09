@@ -1,6 +1,11 @@
-# DoubleConflict
+# Rust_out
 
 A retro Game Boy-style breakout game built with Rust and egui, featuring authentic CRT display effects.
+
+Author notes:
+Built as an experiment to see how rust GUI's can be leveraged for game dev. This runs very very poorly. I might be able to optimize further by implementing some matrix math, but dumping to a 2d image and manipulating that tanks the fps to unplayable levels. I'll probably leave this repo idle for the time being but I'm a fan of imgui in c++ and egui seems like pretty comparable in rust.
+
+If you want the game to run at full 60fps you need to disable the screen warping and pixel glow. These effects are done in a lazy manner (zero optimization or math thought). 
 
 ## Controls
 
